@@ -1,0 +1,168 @@
+Variable
+---------
+1.var--->1995
+        var identifier= value;
+
+--global variable 
+(declaration, Initializatin, redeclaration, reinitialization)
+
+
+
+2.let-->2015
+
+declaration, reInitializatin, reinitialization)
+
+3.const-->
+
+const declaration not possible (declration + intialization at one time)
+redeclaration and reinitialization is not possible 
+
+
+
+KEYWORD -->
+--------
+
+keyword are predefine word whose task is fixed
+we can utilized keyword but we cant change its task 
+keyword must nt used as identifier 
+
+ 
+
+identifier -->
+--------------
+it is name provided to variable 
+we must not used  keyword as identifier
+ex: let true=90 (thrown error)
+
+we cant use no at start like 4am=vbalue not possible 
+it mustnot contain space 
+ 
+we cant use special symbol expect $ and _
+
+
+
+dayatype--->
+1.Primitive --> unmuttable
+string,number,boolean,null,undefined ,symbole ,bigint 
+
+2.nonprimitive--> muttable
+array,object,function      
+
+operator--->
+operator is nothing but symbol which is used to perform some 
+
+a] Arithmatic operator--> + - * / %  88(power)
+b] Assignment Operator-->=  += -= *= /=    %=
+c]Relational operator -->  > < >= <= != == ===(it strictly check datatype)
+
+
+
+
+Conditional Statements in JavaScript
+
+Conditional statements are used to make decisions in a program. They allow code to run only when a specific condition is true.
+
+if Statement
+
+Used to execute a block of code when a condition is true.
+
+Condition used:
+Any expression that results in a truthy or falsy value
+
+Points:
+
+The code inside runs only if the condition is true.
+
+If the condition is false, the code is skipped.
+
+Non-boolean values are converted into true or false automatically.
+
+Use Case:
+Used when a task should run only under one condition.
+
+if–else Statement
+
+Used to choose between two blocks of code.
+
+Condition used:
+Boolean or comparison expression
+
+Points:
+
+Executes one block if the condition is true.
+
+Executes the else block if the condition is false.
+
+Ensures that one block always runs.
+
+Use Case:
+Used in decision-making like yes/no scenarios. 
+
+
+
+
+Function:
+
+1)Named Function
+2)Annonymous Functionx
+3)Function with expression 
+4)first class function--->the function which is stored in variable this is first class function
+
+5)IIFE (Immediate invoke function expression)
+
+
+6)Higher order function:
+Create a higher-order function that takes another function as an argument and executes it.
+
+
+ 7)callback function- the function which is passed as argument to another function is called callback function
++
+
+
+Scope-->
+
+scope is the area where a variable is defined and can be accessed. 
+In JavaScript, there are three types of scope: 
+global scope,-->var
+script----->let, const
+local /function scope,--->inside any function
+block scope.-->within {}
+
+
+
+
+String in JavaScrip-->
+
+//string is a sequence of characters.
+//  It is used to store and manipulate text. 
+// In JavaScript, strings are immutable, which means that once a string is created, it cannot be changed. 
+// However, you can create a new string by concatenating two or more strings together.
+
+
+(backtick) ` is used to create a template literal. It allows you to embed expressions inside a string. The expressions are evaluated and the result is included in the string.
+
+ we  use backticks to create a template literal and ${} to insert the value of the variable in a mid of senence
+
+
+
+
+
+Looping Statements---
+
+Array---
+
+//Array is used to store multiple type of element in a single variable. It is a data structure that can hold a collection of values.
+// In JavaScript, arrays are dynamic, which means that you can add or remove elements from an array at any time. 
+// Arrays are also zero-indexed, which means that the first element of an array is at index 0, the second element is at index 1, and so on.
+
+
+let b=new Array('abc','english',45,67,89);
+console.log(b);
+
+
+//?here Array is a constructor function that is used to create an array. 
+// ? The new keyword is used to create an instance of the Array constructor function. T
+// he elements of the array are passed as arguments to the Array constructor function.
+
+
+
